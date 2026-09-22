@@ -1,5 +1,7 @@
 # Storex eZee Tab 785D11-S
 
+Original Storex firmware, originally distributed publicly by Storex for the eZee Tab 785D11-S
+
 ## Specifications
 
 | Specification | Details |
