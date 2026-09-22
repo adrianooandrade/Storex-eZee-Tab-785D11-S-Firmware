@@ -1,6 +1,29 @@
-# Storex eZee Tab 785D11-S
+# Firmware Source
 
-Original Storex firmware, originally distributed publicly by Storex for the eZee Tab 785D11-S
+Device:
+Storex eZee Tab 785D11-S
+
+Firmware:
+`785D11-S-A20_K790_K7901L1C_PG_1311059_20131115.rar`
+
+## Provenance
+
+This firmware was originally distributed by Storex as firmware
+for the eZee Tab 785D11-S.
+
+The original Storex download URL is preserved in the project
+documentation where available.
+
+## Redistribution
+
+The firmware is preserved here for historical/device-recovery
+purposes, unchanged from the official defunct source:
+http://www.storex.eu/download/fw/785D11-S-A20_K790_K7901L1C_PG_1311059_20131115.rar
+
+No claim is made that the firmware is open-source or that Storex
+granted a third party redistribution license.
+
+
 
 ## Specifications
 
@@ -23,14 +46,6 @@ Original Storex firmware, originally distributed publicly by Storex for the eZee
 | Dimensions | 200 × 135 × 8.2 mm |
 | Weight | ~300 g |
 
-## Firmware
-
-785D11-S-A20_K790_K7901L1C_PG_1311059_20131115.rar
-
-Target:
-
-Storex eZee Tab 785D11-S  
-Allwinner A20
 
 ## Flash via microSD
 
