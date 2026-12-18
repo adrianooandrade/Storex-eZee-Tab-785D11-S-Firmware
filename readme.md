@@ -11,13 +11,10 @@ Firmware:
 This firmware was originally distributed by Storex as firmware
 for the eZee Tab 785D11-S.
 
-The original Storex download URL is preserved in the project
-documentation where available.
-
 ## Redistribution
 
 The firmware is preserved here for historical/device-recovery
-purposes, unchanged from the official defunct source:
+purposes, unchanged from the official defunct download URL source:
 http://www.storex.eu/download/fw/785D11-S-A20_K790_K7901L1C_PG_1311059_20131115.rar
 
 No claim is made that the firmware is open-source or that Storex
